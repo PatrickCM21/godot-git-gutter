@@ -2,6 +2,8 @@
 
 A lightweight Godot 4 EditorPlugin that adds VS Code–style Git diff indicators and inline hover previews directly inside Godot's built-in Script Editor.
 
+![Git Gutter in Godot Script Editor](screenshots/preview.png)
+
 ## Features
 - **Diff gutter indicators (against `HEAD`):**
   - **Green bar** for added lines (and untracked files)
